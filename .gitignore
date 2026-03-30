@@ -1,0 +1,29 @@
+# Node modules
+node_modules/
+
+# Environment variables (VERY IMPORTANT)
+.env
+.env.*
+
+# Build folders
+dist/
+build/
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Optional (frontend specific)
+frontend/node_modules/
+frontend/dist/
+
+# Optional (backend specific)
+backend/node_modules/
